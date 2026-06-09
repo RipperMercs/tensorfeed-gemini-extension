@@ -1,0 +1,12 @@
+{
+  "name": "tensorfeed",
+  "version": "1.0.0",
+  "description": "Live AI ecosystem data for Gemini CLI: real-time AI service status, model pricing and benchmarks, AI news, AI-stack CVEs, and the coding-agent leaderboard via the TensorFeed.ai MCP server.",
+  "mcpServers": {
+    "tensorfeed": {
+      "command": "npx",
+      "args": ["-y", "@tensorfeed/mcp-server"]
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
